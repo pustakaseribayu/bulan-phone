@@ -20,42 +20,42 @@ PSB_IG("bulan", {
   user: {
     "handle": "sate_bulan",
     "name": "Bulan 🌑",
-    "pic": "",
+    "pic": "https://images.pexels.com/photos/28948485/pexels-photo-28948485.jpeg?auto=compress&cs=tinysrgb&w=400",
     "pic_idea": "Gambar bulan / gambar sate / gambar kucing hitam",
     "bio": "Budak uni! 📚\nGerai Sate Ikan di Pasar Malam Sri Kundang: 8.00 p.m. - 12.00 a.m 🐟",
     "followers": 967,
     "following": 480,
     "highlights": [   // the circles under the bio
       {"title": "Uni Life", "cover": "", "frames": [
-        {"text": "😵‍💫", "img": "", "idea": "Gambar buku / assignment"},
-        {"text": "", "img": "", "idea": "Gambar keyboard"},
-        {"text": "", "img": "", "idea": "Gambar kelas"},
+        {"text": "😵‍💫", "img": "https://images.pexels.com/photos/12561284/pexels-photo-12561284.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar buku / assignment"},
+        {"text": "", "img": "https://images.pexels.com/photos/10949671/pexels-photo-10949671.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar keyboard"},
+        {"text": "", "img": "https://images.pexels.com/photos/30561676/pexels-photo-30561676.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar kelas"},
       ]},
       {"title": "Keluarga", "cover": "", "frames": [
-        {"text": "", "img": "", "idea": "Gambar Nenek"},
-        {"text": "", "img": "", "idea": "Gambar makan dengan Harun"},
-        {"text": "", "img": "", "idea": "Gambar mereka lepak"},
+        {"text": "", "img": "https://images.pexels.com/photos/37670624/pexels-photo-37670624.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar Nenek"},
+        {"text": "", "img": "https://images.pexels.com/photos/20089303/pexels-photo-20089303.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar makan dengan Harun"},
+        {"text": "", "img": "https://images.pexels.com/photos/36579884/pexels-photo-36579884.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar mereka lepak"},
       ]},
       {"title": "Sate Nenek", "cover": "", "frames": [
         {"text": "RM1 secucuk"},
-        {"text": "Nenek suruh rajin senyum sikit", "img": "", "idea": "Gambar orang ramai"},
-        {"text": "", "img": "", "idea": "Gambar sate"},
-        {"text": "", "img": "", "idea": "Gambar bungkus-bungkus"},
-        {"text": "", "img": "", "idea": "Gambar pasar malam"},
+        {"text": "Nenek suruh rajin senyum sikit", "img": "https://images.pexels.com/photos/18491579/pexels-photo-18491579.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar orang ramai"},
+        {"text": "", "img": "https://images.pexels.com/photos/37368948/pexels-photo-37368948.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar sate"},
+        {"text": "", "img": "https://images.pexels.com/photos/37189123/pexels-photo-37189123.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar bungkus-bungkus"},
+        {"text": "", "img": "https://images.pexels.com/photos/15565035/pexels-photo-15565035.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar pasar malam"},
       ]},
     ]
   },
 
   // ---------- STORIES (the ring around the profile picture) ----------
   stories: [
-    {"text": "Gerai dah buka! 🐟", "img": "", "idea": "Gambar kedai / pasar malam", "time": "3h"},
+    {"text": "Gerai dah buka! 🐟", "img": "https://images.pexels.com/photos/31499634/pexels-photo-31499634.jpeg?auto=compress&cs=tinysrgb&w=1080", "idea": "Gambar kedai / pasar malam", "time": "3h"},
     {"text": "Abang Jebat betul-betul order 70 cucuk 😭", "time": "1h"},
   ],
 
   // ---------- POSTS (newest first) ----------
   posts: [
     {
-      "img": "",   "idea": "Gambar sate",
+      "img": "https://images.pexels.com/photos/37233980/pexels-photo-37233980.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar sate",
       "caption": "Malam ni nenek dan Bulan akan buka gerai sampai habis jualan! RM1 secucuk 🐟",
       "time": "8 hours ago",
       "likes": ["jebat"], "extra": 67,
@@ -67,7 +67,7 @@ PSB_IG("bulan", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar lepak / healing / spend time dengan Nenek",
+      "img": "https://images.pexels.com/photos/34172034/pexels-photo-34172034.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar lepak / healing / spend time dengan Nenek",
       "caption": "AKHIRNYA CUTI SEM",
       "time": "1 week ago",
       "likes": ["anggun"], "extra": 17,
@@ -77,7 +77,7 @@ PSB_IG("bulan", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar kertas bersepah",
+      "img": "https://images.pexels.com/photos/6539020/pexels-photo-6539020.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar kertas bersepah",
       "caption": "Assignments 😵",
       "time": "3 weeks ago",
       "likes": ["nuha"], "extra": 102,
@@ -88,7 +88,7 @@ PSB_IG("bulan", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar makanan / mangkuk tingkat",
+      "img": "https://images.pexels.com/photos/16052430/pexels-photo-16052430.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar makanan / mangkuk tingkat",
       "caption": "Abang @harunila_ datang kolej Bulan. Semua dia masak sendiri!",
       "time": "1 month ago",
       "likes": ["nuha"], "extra": 98,
@@ -100,7 +100,7 @@ PSB_IG("bulan", {
       ]
     },
     {
-      "img": "",   "idea": "Gambar kubur / gambar bangunan kolej",
+      "img": "https://images.pexels.com/photos/32140177/pexels-photo-32140177.jpeg?auto=compress&cs=tinysrgb&w=1080",   "idea": "Gambar kubur / gambar bangunan kolej",
       "caption": "Datuk, Bulan nak bagitahu yang Bulan dapat masuk universiti.",
       "time": "3 months ago",
       "likes": ["nuha"], "extra": 98,
